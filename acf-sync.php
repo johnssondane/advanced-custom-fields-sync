@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name:       Advanced Custom Fields Sync
- * Plugin URI:        https://github.com/johnssondane/advanced-custom-fields-sync
+ * Plugin Name:       ACF Sync
+ * Plugin URI:        https://github.com/johnssondane/acf-sync
  * Description:       Save ACF fields to JSON files all at once.
  * Version:           1.0.0
  * Author:            dane

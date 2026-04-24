@@ -1,4 +1,4 @@
-# Advanced Custom Fields Sync
+# ACF Sync
 
 Simple utility to sync all ACF data to JSON files in one go.
 
